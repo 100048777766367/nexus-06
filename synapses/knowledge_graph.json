@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "peranemids are",
-        "They",
         "the Eugleni",
         "Assembly",
         "Republic (Northern",
@@ -99,10 +97,11 @@
         "Rupert and",
         "Alex",
         "Alex Dow",
-        "the Ameri"
+        "the Ameri",
+        "Pennsylvania",
+        "Representatives, District"
     ],
     "edges": [
-        "Served --[member]--> the San",
         "Charles --[duke]--> Orléans: Charles",
         "Was --[also]--> Duke",
         "Welcome --[the]--> Plains: Welcome",
@@ -251,6 +250,7 @@
         "Gamer --[network:]--> Gamer Network",
         "Founded --[1999]--> Rupert and",
         "Alex --[dow:]--> Alex Dow",
-        "Served --[president]--> the Ameri"
+        "Served --[president]--> the Ameri",
+        "Pennsylvania --[house]--> Representatives, District"
     ]
 }
