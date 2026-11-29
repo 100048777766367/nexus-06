@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Coraciimorphae:",
-        "clade birds",
-        "Peranemid:",
         "peranemids are",
         "They",
         "the Eugleni",
@@ -99,11 +96,12 @@
         "Gamer",
         "Gamer Network",
         "Founded",
-        "Rupert and"
+        "Rupert and",
+        "Alex",
+        "Alex Dow",
+        "the Ameri"
     ],
     "edges": [
-        "Produces --[the]--> web series",
-        "Leon --[williams]--> (politician): Leon",
         "Served --[member]--> the San",
         "Charles --[duke]--> Orléans: Charles",
         "Was --[also]--> Duke",
@@ -251,6 +249,8 @@
         "Nestor --[peak:]--> Nestor Peak",
         "Wicked --[jazz]--> Sounds: Wicked",
         "Gamer --[network:]--> Gamer Network",
-        "Founded --[1999]--> Rupert and"
+        "Founded --[1999]--> Rupert and",
+        "Alex --[dow:]--> Alex Dow",
+        "Served --[president]--> the Ameri"
     ]
 }
