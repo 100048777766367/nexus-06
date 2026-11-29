@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "San",
-        "Tsai (Tai",
-        "Are",
-        "are Electrocution",
         "Coraciimorphae:",
         "clade birds",
         "Peranemid:",
@@ -99,11 +95,13 @@
         "Nestor",
         "Nestor Peak",
         "Wicked",
-        "Sounds: Wicked"
+        "Sounds: Wicked",
+        "Gamer",
+        "Gamer Network",
+        "Founded",
+        "Rupert and"
     ],
     "edges": [
-        "Laura --[pillay:]--> Laura Pillay",
-        "Humza --[arshad:]--> Humza Mohammed",
         "Produces --[the]--> web series",
         "Leon --[williams]--> (politician): Leon",
         "Served --[member]--> the San",
@@ -251,6 +249,8 @@
         "Furir --[bari]--> Iftari: Furir",
         "Echoes --[the]--> End: Echoes",
         "Nestor --[peak:]--> Nestor Peak",
-        "Wicked --[jazz]--> Sounds: Wicked"
+        "Wicked --[jazz]--> Sounds: Wicked",
+        "Gamer --[network:]--> Gamer Network",
+        "Founded --[1999]--> Rupert and"
     ]
 }
