@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "the Eugleni",
-        "Assembly",
         "Republic (Northern",
         "Has",
         "elected",
@@ -99,10 +97,11 @@
         "Alex Dow",
         "the Ameri",
         "Pennsylvania",
-        "Representatives, District"
+        "Representatives, District",
+        "Evacuation",
+        "(Massachusetts): Evacuation"
     ],
     "edges": [
-        "Charles --[duke]--> Orléans: Charles",
         "Was --[also]--> Duke",
         "Welcome --[the]--> Plains: Welcome",
         "Birger --[sandzén]--> Memorial Gallery:",
@@ -251,6 +250,7 @@
         "Founded --[1999]--> Rupert and",
         "Alex --[dow:]--> Alex Dow",
         "Served --[president]--> the Ameri",
-        "Pennsylvania --[house]--> Representatives, District"
+        "Pennsylvania --[house]--> Representatives, District",
+        "Evacuation --[day]--> (Massachusetts): Evacuation"
     ]
 }
