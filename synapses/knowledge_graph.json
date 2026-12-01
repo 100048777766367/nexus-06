@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "are common",
-        "Pennsylvania's",
         "Senate district:",
         "Valdecastillo:",
         "locality located",
@@ -99,10 +97,11 @@
         "Béa",
         "Béa Ercolini",
         "She",
-        "the editor-in-chief"
+        "the editor-in-chief",
+        "Juan",
+        "Juan Albarracín"
     ],
     "edges": [
-        "Birger --[sandzén]--> Memorial Gallery:",
         "The --[memorial]--> art gallery",
         "Erkki --[hara:]--> Erkki Jalmari",
         "Was --[member]--> the Parliament",
@@ -251,6 +250,7 @@
         "Pennsylvania --[house]--> Representatives, District",
         "Evacuation --[day]--> (Massachusetts): Evacuation",
         "Béa --[ercolini:]--> Béa Ercolini",
-        "She --[was]--> the editor-in-chief"
+        "She --[was]--> the editor-in-chief",
+        "Juan --[albarracín:]--> Juan Albarracín"
     ]
 }
