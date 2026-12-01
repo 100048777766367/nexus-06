@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Republic (Northern",
-        "Has",
-        "elected",
-        "Diethanolamide:",
         "are common",
         "Pennsylvania's",
         "Senate district:",
@@ -99,11 +95,13 @@
         "Pennsylvania",
         "Representatives, District",
         "Evacuation",
-        "(Massachusetts): Evacuation"
+        "(Massachusetts): Evacuation",
+        "Béa",
+        "Béa Ercolini",
+        "She",
+        "the editor-in-chief"
     ],
     "edges": [
-        "Was --[also]--> Duke",
-        "Welcome --[the]--> Plains: Welcome",
         "Birger --[sandzén]--> Memorial Gallery:",
         "The --[memorial]--> art gallery",
         "Erkki --[hara:]--> Erkki Jalmari",
@@ -251,6 +249,8 @@
         "Alex --[dow:]--> Alex Dow",
         "Served --[president]--> the Ameri",
         "Pennsylvania --[house]--> Representatives, District",
-        "Evacuation --[day]--> (Massachusetts): Evacuation"
+        "Evacuation --[day]--> (Massachusetts): Evacuation",
+        "Béa --[ercolini:]--> Béa Ercolini",
+        "She --[was]--> the editor-in-chief"
     ]
 }
