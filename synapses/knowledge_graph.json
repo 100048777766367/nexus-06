@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Senate district:",
-        "Valdecastillo:",
         "locality located",
         "Xerces",
         "The Xerces",
@@ -99,10 +97,11 @@
         "She",
         "the editor-in-chief",
         "Juan",
-        "Juan Albarracín"
+        "Juan Albarracín",
+        "Oldsmobile",
+        "Cruiser: The"
     ],
     "edges": [
-        "The --[memorial]--> art gallery",
         "Erkki --[hara:]--> Erkki Jalmari",
         "Was --[member]--> the Parliament",
         "The --[man]--> the Gray",
@@ -251,6 +250,7 @@
         "Evacuation --[day]--> (Massachusetts): Evacuation",
         "Béa --[ercolini:]--> Béa Ercolini",
         "She --[was]--> the editor-in-chief",
-        "Juan --[albarracín:]--> Juan Albarracín"
+        "Juan --[albarracín:]--> Juan Albarracín",
+        "Oldsmobile --[vista]--> Cruiser: The"
     ]
 }
