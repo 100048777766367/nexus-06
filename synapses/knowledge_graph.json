@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "The Xerces",
-        "The",
-        "live",
         "Sigurd",
         "Sigurd opera",
         "South",
@@ -99,11 +96,12 @@
         "Oldsmobile",
         "Cruiser: The",
         "Mentakab",
-        "station: The"
+        "station: The",
+        "Judith",
+        "Judith Shea",
+        "awarded degree"
     ],
     "edges": [
-        "Was --[member]--> the Parliament",
-        "The --[man]--> the Gray",
         "Sequel --[the]--> Man the",
         "Yaksha --[kingdom:]--> The Yaksha",
         "Kubera --[referred]--> the",
@@ -251,6 +249,8 @@
         "She --[was]--> the editor-in-chief",
         "Juan --[albarracín:]--> Juan Albarracín",
         "Oldsmobile --[vista]--> Cruiser: The",
-        "Mentakab --[railway]--> station: The"
+        "Mentakab --[railway]--> station: The",
+        "Judith --[shea:]--> Judith Shea",
+        "She --[was]--> awarded degree"
     ]
 }
