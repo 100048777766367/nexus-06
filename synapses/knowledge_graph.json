@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "locality located",
-        "Xerces",
         "The Xerces",
         "The",
         "live",
@@ -99,10 +97,11 @@
         "Juan",
         "Juan Albarracín",
         "Oldsmobile",
-        "Cruiser: The"
+        "Cruiser: The",
+        "Mentakab",
+        "station: The"
     ],
     "edges": [
-        "Erkki --[hara:]--> Erkki Jalmari",
         "Was --[member]--> the Parliament",
         "The --[man]--> the Gray",
         "Sequel --[the]--> Man the",
@@ -251,6 +250,7 @@
         "Béa --[ercolini:]--> Béa Ercolini",
         "She --[was]--> the editor-in-chief",
         "Juan --[albarracín:]--> Juan Albarracín",
-        "Oldsmobile --[vista]--> Cruiser: The"
+        "Oldsmobile --[vista]--> Cruiser: The",
+        "Mentakab --[railway]--> station: The"
     ]
 }
