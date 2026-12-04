@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Sigurd",
-        "Sigurd opera",
-        "South",
-        "Tennessee: South",
         "Lamé's",
         "quartic: Lamé's",
         "Nature",
@@ -99,11 +95,13 @@
         "station: The",
         "Judith",
         "Judith Shea",
-        "awarded degree"
+        "awarded degree",
+        "Douglas",
+        "Sir Douglas",
+        "Was",
+        "chairman HSBC"
     ],
     "edges": [
-        "Sequel --[the]--> Man the",
-        "Yaksha --[kingdom:]--> The Yaksha",
         "Kubera --[referred]--> the",
         "Never --[the]--> End Infinity:",
         "Was --[originally]--> published KID",
@@ -251,6 +249,8 @@
         "Oldsmobile --[vista]--> Cruiser: The",
         "Mentakab --[railway]--> station: The",
         "Judith --[shea:]--> Judith Shea",
-        "She --[was]--> awarded degree"
+        "She --[was]--> awarded degree",
+        "Douglas --[flint:]--> Sir Douglas",
+        "Was --[the]--> chairman HSBC"
     ]
 }
