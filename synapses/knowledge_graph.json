@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lamé's",
-        "quartic: Lamé's",
         "Nature",
         "Microbiology: Nature",
         "Francis",
@@ -99,10 +97,11 @@
         "Douglas",
         "Sir Douglas",
         "Was",
-        "chairman HSBC"
+        "chairman HSBC",
+        "Giorgi",
+        "Giorgi Kakhelishvili"
     ],
     "edges": [
-        "Kubera --[referred]--> the",
         "Never --[the]--> End Infinity:",
         "Was --[originally]--> published KID",
         "Maritime --[union:]--> Maritime Union",
@@ -251,6 +250,7 @@
         "Judith --[shea:]--> Judith Shea",
         "She --[was]--> awarded degree",
         "Douglas --[flint:]--> Sir Douglas",
-        "Was --[the]--> chairman HSBC"
+        "Was --[the]--> chairman HSBC",
+        "Giorgi --[kakhelishvili:]--> Giorgi Kakhelishvili"
     ]
 }
