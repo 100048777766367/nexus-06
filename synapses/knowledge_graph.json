@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Nature",
-        "Microbiology: Nature",
         "Francis",
         "Sherman: Francis",
         "Served",
@@ -99,10 +97,11 @@
         "Was",
         "chairman HSBC",
         "Giorgi",
-        "Giorgi Kakhelishvili"
+        "Giorgi Kakhelishvili",
+        "Let",
+        "Praises Ring:"
     ],
     "edges": [
-        "Never --[the]--> End Infinity:",
         "Was --[originally]--> published KID",
         "Maritime --[union:]--> Maritime Union",
         "Vescera --[(ad]--> Piscinam): Vescera,",
@@ -251,6 +250,7 @@
         "She --[was]--> awarded degree",
         "Douglas --[flint:]--> Sir Douglas",
         "Was --[the]--> chairman HSBC",
-        "Giorgi --[kakhelishvili:]--> Giorgi Kakhelishvili"
+        "Giorgi --[kakhelishvili:]--> Giorgi Kakhelishvili",
+        "Let --[the]--> Praises Ring:"
     ]
 }
