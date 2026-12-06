@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Served",
-        "cavalry and",
-        "Chemin",
-        "Val Passey:",
         "Mi)",
         "heritage railway",
         "Shiba",
@@ -99,11 +95,13 @@
         "Let",
         "Praises Ring:",
         "Delphinium",
-        "Delphinium parishii,"
+        "Delphinium parishii,",
+        "Barenaked",
+        "Barenaked Ladies",
+        "The",
+        "began duo"
     ],
     "edges": [
-        "Maritime --[union:]--> Maritime Union",
-        "Vescera --[(ad]--> Piscinam): Vescera,",
         "Has --[been]--> ident",
         "Post --[house]--> (Alton, Illinois):",
         "Alton, --[illinois,]--> United States",
@@ -251,6 +249,8 @@
         "Was --[the]--> chairman HSBC",
         "Giorgi --[kakhelishvili:]--> Giorgi Kakhelishvili",
         "Let --[the]--> Praises Ring:",
-        "Delphinium --[parishii:]--> Delphinium parishii,"
+        "Delphinium --[parishii:]--> Delphinium parishii,",
+        "Barenaked --[ladies:]--> Barenaked Ladies",
+        "The --[group]--> began duo"
     ]
 }
