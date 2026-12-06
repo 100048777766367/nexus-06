@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mi)",
-        "heritage railway",
         "Shiba",
         "Shiba clan",
         "Buffalo",
@@ -99,10 +97,11 @@
         "Barenaked",
         "Barenaked Ladies",
         "The",
-        "began duo"
+        "began duo",
+        "José",
+        "López Arriortúa:"
     ],
     "edges": [
-        "Has --[been]--> ident",
         "Post --[house]--> (Alton, Illinois):",
         "Alton, --[illinois,]--> United States",
         "William --[post,]--> steamboa",
@@ -251,6 +250,7 @@
         "Let --[the]--> Praises Ring:",
         "Delphinium --[parishii:]--> Delphinium parishii,",
         "Barenaked --[ladies:]--> Barenaked Ladies",
-        "The --[group]--> began duo"
+        "The --[group]--> began duo",
+        "José --[ignacio]--> López Arriortúa:"
     ]
 }
