@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Francis",
-        "Sherman: Francis",
         "Served",
         "cavalry and",
         "Chemin",
@@ -99,10 +97,11 @@
         "Giorgi",
         "Giorgi Kakhelishvili",
         "Let",
-        "Praises Ring:"
+        "Praises Ring:",
+        "Delphinium",
+        "Delphinium parishii,"
     ],
     "edges": [
-        "Was --[originally]--> published KID",
         "Maritime --[union:]--> Maritime Union",
         "Vescera --[(ad]--> Piscinam): Vescera,",
         "Has --[been]--> ident",
@@ -251,6 +250,7 @@
         "Douglas --[flint:]--> Sir Douglas",
         "Was --[the]--> chairman HSBC",
         "Giorgi --[kakhelishvili:]--> Giorgi Kakhelishvili",
-        "Let --[the]--> Praises Ring:"
+        "Let --[the]--> Praises Ring:",
+        "Delphinium --[parishii:]--> Delphinium parishii,"
     ]
 }
