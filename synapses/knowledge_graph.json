@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Shiba",
-        "Shiba clan",
         "Buffalo",
         "Hawks: The",
         "was member",
@@ -99,10 +97,11 @@
         "The",
         "began duo",
         "José",
-        "López Arriortúa:"
+        "López Arriortúa:",
+        "Yamanome",
+        "Yamanome Station"
     ],
     "edges": [
-        "Post --[house]--> (Alton, Illinois):",
         "Alton, --[illinois,]--> United States",
         "William --[post,]--> steamboa",
         "Gwr --[7800]--> Class 7802",
@@ -251,6 +250,7 @@
         "Delphinium --[parishii:]--> Delphinium parishii,",
         "Barenaked --[ladies:]--> Barenaked Ladies",
         "The --[group]--> began duo",
-        "José --[ignacio]--> López Arriortúa:"
+        "José --[ignacio]--> López Arriortúa:",
+        "Yamanome --[station:]--> Yamanome Station"
     ]
 }
