@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Buffalo",
-        "Hawks: The",
         "was member",
         "John",
         "John Lowndes",
@@ -99,10 +97,11 @@
         "José",
         "López Arriortúa:",
         "Yamanome",
-        "Yamanome Station"
+        "Yamanome Station",
+        "Fanconi",
+        "group protein:"
     ],
     "edges": [
-        "Alton, --[illinois,]--> United States",
         "William --[post,]--> steamboa",
         "Gwr --[7800]--> Class 7802",
         "Built --[the]--> Great Western",
@@ -251,6 +250,7 @@
         "Barenaked --[ladies:]--> Barenaked Ladies",
         "The --[group]--> began duo",
         "José --[ignacio]--> López Arriortúa:",
-        "Yamanome --[station:]--> Yamanome Station"
+        "Yamanome --[station:]--> Yamanome Station",
+        "Fanconi --[anemia]--> group protein:"
     ]
 }
