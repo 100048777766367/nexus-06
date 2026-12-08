@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Democratic Party,",
-        "Courtland",
-        "Courtland Milloy",
-        "Joined",
         "Post 1975",
         "Søreide",
         "Søreide Church",
@@ -99,11 +95,13 @@
         "Battle",
         "The battle",
         "Took",
-        "the September"
+        "the September",
+        "Raja",
+        "Raja Makutam",
+        "Reddy",
+        "the Vauhini"
     ],
     "edges": [
-        "Built --[the]--> Great Western",
-        "Miss --[usa]--> 2024: Miss",
         "Tudor --[navy:]--> The Tudor",
         "The --[period]--> involved",
         "Graaff-reinet: --[graaff-reinet,]--> officially renamed",
@@ -251,6 +249,8 @@
         "Yamanome --[station:]--> Yamanome Station",
         "Fanconi --[anemia]--> group protein:",
         "Battle --[stołowicze:]--> The battle",
-        "Took --[place]--> the September"
+        "Took --[place]--> the September",
+        "Raja --[makutam:]--> Raja Makutam",
+        "Reddy --[under]--> the Vauhini"
     ]
 }
