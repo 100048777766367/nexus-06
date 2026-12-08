@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "was member",
-        "John",
-        "John Lowndes",
-        "Member",
         "Democratic Party,",
         "Courtland",
         "Courtland Milloy",
@@ -99,11 +95,13 @@
         "Yamanome",
         "Yamanome Station",
         "Fanconi",
-        "group protein:"
+        "group protein:",
+        "Battle",
+        "The battle",
+        "Took",
+        "the September"
     ],
     "edges": [
-        "William --[post,]--> steamboa",
-        "Gwr --[7800]--> Class 7802",
         "Built --[the]--> Great Western",
         "Miss --[usa]--> 2024: Miss",
         "Tudor --[navy:]--> The Tudor",
@@ -251,6 +249,8 @@
         "The --[group]--> began duo",
         "José --[ignacio]--> López Arriortúa:",
         "Yamanome --[station:]--> Yamanome Station",
-        "Fanconi --[anemia]--> group protein:"
+        "Fanconi --[anemia]--> group protein:",
+        "Battle --[stołowicze:]--> The battle",
+        "Took --[place]--> the September"
     ]
 }
