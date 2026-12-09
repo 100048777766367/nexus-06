@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Post 1975",
-        "Søreide",
         "Søreide Church",
         "Victoria",
         "The Victoria",
@@ -99,10 +97,11 @@
         "Raja",
         "Raja Makutam",
         "Reddy",
-        "the Vauhini"
+        "the Vauhini",
+        "Robert",
+        "Robert Brieger"
     ],
     "edges": [
-        "Tudor --[navy:]--> The Tudor",
         "The --[period]--> involved",
         "Graaff-reinet: --[graaff-reinet,]--> officially renamed",
         "Rumpus --[cat:]--> The Great",
@@ -251,6 +250,7 @@
         "Battle --[stołowicze:]--> The battle",
         "Took --[place]--> the September",
         "Raja --[makutam:]--> Raja Makutam",
-        "Reddy --[under]--> the Vauhini"
+        "Reddy --[under]--> the Vauhini",
+        "Robert --[brieger:]--> Robert Brieger"
     ]
 }
