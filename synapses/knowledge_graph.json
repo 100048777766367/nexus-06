@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Søreide Church",
-        "Victoria",
         "The Victoria",
         "flesh with",
         "This",
@@ -99,10 +97,11 @@
         "Reddy",
         "the Vauhini",
         "Robert",
-        "Robert Brieger"
+        "Robert Brieger",
+        "Lee",
+        "Lee Robert"
     ],
     "edges": [
-        "The --[period]--> involved",
         "Graaff-reinet: --[graaff-reinet,]--> officially renamed",
         "Rumpus --[cat:]--> The Great",
         "Eliot's --[1939]--> book Old",
@@ -251,6 +250,7 @@
         "Took --[place]--> the September",
         "Raja --[makutam:]--> Raja Makutam",
         "Reddy --[under]--> the Vauhini",
-        "Robert --[brieger:]--> Robert Brieger"
+        "Robert --[brieger:]--> Robert Brieger",
+        "Lee --[artoe:]--> Lee Robert"
     ]
 }
