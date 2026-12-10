@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The Victoria",
-        "flesh with",
         "This",
         "cultivar",
         "Mykolayiv",
@@ -99,10 +97,11 @@
         "Robert",
         "Robert Brieger",
         "Lee",
-        "Lee Robert"
+        "Lee Robert",
+        "Bohanon:",
+        "Lee Bohanon"
     ],
     "edges": [
-        "Graaff-reinet: --[graaff-reinet,]--> officially renamed",
         "Rumpus --[cat:]--> The Great",
         "Eliot's --[1939]--> book Old",
         "Transgender --[history]--> (book): Transgender",
@@ -251,6 +250,7 @@
         "Raja --[makutam:]--> Raja Makutam",
         "Reddy --[under]--> the Vauhini",
         "Robert --[brieger:]--> Robert Brieger",
-        "Lee --[artoe:]--> Lee Robert"
+        "Lee --[artoe:]--> Lee Robert",
+        "Bohanon: --[luther]--> Lee Bohanon"
     ]
 }
