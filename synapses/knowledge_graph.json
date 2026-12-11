@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "This",
-        "cultivar",
-        "Mykolayiv",
         "Mykolaiv Shipyard",
         "Originally",
         "the Nikolayev",
@@ -99,11 +96,12 @@
         "Lee",
         "Lee Robert",
         "Bohanon:",
-        "Lee Bohanon"
+        "Lee Bohanon",
+        "Bonner",
+        "Bonner German",
+        "was formed"
     ],
     "edges": [
-        "Rumpus --[cat:]--> The Great",
-        "Eliot's --[1939]--> book Old",
         "Transgender --[history]--> (book): Transgender",
         "Catsfield: --[catsfield]--> village and",
         "Located --[six]--> miles",
@@ -251,6 +249,8 @@
         "Reddy --[under]--> the Vauhini",
         "Robert --[brieger:]--> Robert Brieger",
         "Lee --[artoe:]--> Lee Robert",
-        "Bohanon: --[luther]--> Lee Bohanon"
+        "Bohanon: --[luther]--> Lee Bohanon",
+        "Bonner --[sc:]--> Bonner German",
+        "The --[club]--> was formed"
     ]
 }
