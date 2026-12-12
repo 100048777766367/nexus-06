@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mykolaiv Shipyard",
-        "Originally",
         "the Nikolayev",
         "Mirza",
         "Mirza Begić",
@@ -99,10 +97,11 @@
         "Lee Bohanon",
         "Bonner",
         "Bonner German",
-        "was formed"
+        "was formed",
+        "Paleolithic:",
+        "Paleolithic, Old"
     ],
     "edges": [
-        "Transgender --[history]--> (book): Transgender",
         "Catsfield: --[catsfield]--> village and",
         "Located --[six]--> miles",
         "John --[yoo:]--> John Choon",
@@ -251,6 +250,7 @@
         "Lee --[artoe:]--> Lee Robert",
         "Bohanon: --[luther]--> Lee Bohanon",
         "Bonner --[sc:]--> Bonner German",
-        "The --[club]--> was formed"
+        "The --[club]--> was formed",
+        "Paleolithic: --[the]--> Paleolithic, Old"
     ]
 }
