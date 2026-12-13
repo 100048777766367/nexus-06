@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Mirza Begić",
-        "Center,",
-        "the",
-        "(band): The",
         "Abbreviation",
         "Artists' Network",
         "Reinhard",
@@ -99,11 +95,13 @@
         "Paleolithic:",
         "Paleolithic, Old",
         "All",
-        "Dream: \"All"
+        "Dream: \"All",
+        "Trinidad",
+        "Tobago the",
+        "Sixteen",
+        "eleven men"
     ],
     "edges": [
-        "Located --[six]--> miles",
-        "John --[yoo:]--> John Choon",
         "Heller --[professor]--> Law",
         "Beatrice --[giuliani:]--> Beatrice Giuliani",
         "Slave --[(slave]--> album): Slave",
@@ -251,6 +249,8 @@
         "Bonner --[sc:]--> Bonner German",
         "The --[club]--> was formed",
         "Paleolithic: --[the]--> Paleolithic, Old",
-        "All --[have]--> Dream: \"All"
+        "All --[have]--> Dream: \"All",
+        "Trinidad --[and]--> Tobago the",
+        "Sixteen --[competitors,]--> eleven men"
     ]
 }
