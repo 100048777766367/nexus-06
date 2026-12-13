@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "the Nikolayev",
-        "Mirza",
         "Mirza Begić",
         "Center,",
         "the",
@@ -99,10 +97,11 @@
         "Bonner German",
         "was formed",
         "Paleolithic:",
-        "Paleolithic, Old"
+        "Paleolithic, Old",
+        "All",
+        "Dream: \"All"
     ],
     "edges": [
-        "Catsfield: --[catsfield]--> village and",
         "Located --[six]--> miles",
         "John --[yoo:]--> John Choon",
         "Heller --[professor]--> Law",
@@ -251,6 +250,7 @@
         "Bohanon: --[luther]--> Lee Bohanon",
         "Bonner --[sc:]--> Bonner German",
         "The --[club]--> was formed",
-        "Paleolithic: --[the]--> Paleolithic, Old"
+        "Paleolithic: --[the]--> Paleolithic, Old",
+        "All --[have]--> Dream: \"All"
     ]
 }
