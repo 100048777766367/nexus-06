@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Abbreviation",
-        "Artists' Network",
         "Reinhard",
         "Reinhard Johannes",
         "Hamburg-mitte",
@@ -99,10 +97,11 @@
         "Trinidad",
         "Tobago the",
         "Sixteen",
-        "eleven men"
+        "eleven men",
+        "(spreadsheet",
+        "cross-platform, free,"
     ],
     "edges": [
-        "Heller --[professor]--> Law",
         "Beatrice --[giuliani:]--> Beatrice Giuliani",
         "Slave --[(slave]--> album): Slave",
         "Was --[released]--> 1977 through",
@@ -251,6 +250,7 @@
         "Paleolithic: --[the]--> Paleolithic, Old",
         "All --[have]--> Dream: \"All",
         "Trinidad --[and]--> Tobago the",
-        "Sixteen --[competitors,]--> eleven men"
+        "Sixteen --[competitors,]--> eleven men",
+        "(spreadsheet --[calculator):]--> cross-platform, free,"
     ]
 }
