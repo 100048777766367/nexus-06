@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Reinhard",
-        "Reinhard Johannes",
-        "Hamburg-mitte",
         "district): Hamburg-Mitte",
         "Elects",
         "member via",
@@ -99,11 +96,12 @@
         "Sixteen",
         "eleven men",
         "(spreadsheet",
-        "cross-platform, free,"
+        "cross-platform, free,",
+        "Angels",
+        "Universe: Angels",
+        "role"
     ],
     "edges": [
-        "Beatrice --[giuliani:]--> Beatrice Giuliani",
-        "Slave --[(slave]--> album): Slave",
         "Was --[released]--> 1977 through",
         "Vancouver --[british]--> Columbia Temple:",
         "The --[intent]--> buil",
@@ -251,6 +249,8 @@
         "All --[have]--> Dream: \"All",
         "Trinidad --[and]--> Tobago the",
         "Sixteen --[competitors,]--> eleven men",
-        "(spreadsheet --[calculator):]--> cross-platform, free,"
+        "(spreadsheet --[calculator):]--> cross-platform, free,",
+        "Angels --[the]--> Universe: Angels",
+        "The --[leading]--> role"
     ]
 }
