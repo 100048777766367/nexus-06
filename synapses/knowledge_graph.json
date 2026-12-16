@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "district): Hamburg-Mitte",
-        "Elects",
-        "member via",
-        "Rob",
         "Robert Julian",
         "Nexus-06:",
         "trí tuệ",
@@ -99,11 +95,13 @@
         "cross-platform, free,",
         "Angels",
         "Universe: Angels",
-        "role"
+        "role",
+        "Alperton:",
+        "area north-west",
+        "Forms",
+        "southern part"
     ],
     "edges": [
-        "Was --[released]--> 1977 through",
-        "Vancouver --[british]--> Columbia Temple:",
         "The --[intent]--> buil",
         "Sacred --[heart]--> (Dio album):",
         "Heavy --[metal]--> band Dio",
@@ -251,6 +249,8 @@
         "Sixteen --[competitors,]--> eleven men",
         "(spreadsheet --[calculator):]--> cross-platform, free,",
         "Angels --[the]--> Universe: Angels",
-        "The --[leading]--> role"
+        "The --[leading]--> role",
+        "Alperton: --[alperton]--> area north-west",
+        "Forms --[the]--> southern part"
     ]
 }
