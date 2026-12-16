@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Robert Julian",
-        "Nexus-06:",
-        "trí tuệ",
         "Youssof",
         "Youssof Tolba",
         "Competed",
@@ -99,11 +96,12 @@
         "Alperton:",
         "area north-west",
         "Forms",
-        "southern part"
+        "southern part",
+        "Arc",
+        "(D-05): ARC",
+        "ARC Agosto"
     ],
     "edges": [
-        "The --[intent]--> buil",
-        "Sacred --[heart]--> (Dio album):",
         "Heavy --[metal]--> band Dio",
         "Joseph --[andrews:]--> The History",
         "Abraham --[adams,]--> was the",
@@ -251,6 +249,8 @@
         "Angels --[the]--> Universe: Angels",
         "The --[leading]--> role",
         "Alperton: --[alperton]--> area north-west",
-        "Forms --[the]--> southern part"
+        "Forms --[the]--> southern part",
+        "Arc --[julio]--> (D-05): ARC",
+        "She --[and]--> ARC Agosto"
     ]
 }
