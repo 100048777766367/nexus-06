@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Youssof",
-        "Youssof Tolba",
         "Competed",
         "men's individual",
         "Good",
@@ -99,10 +97,11 @@
         "southern part",
         "Arc",
         "(D-05): ARC",
-        "ARC Agosto"
+        "ARC Agosto",
+        "Hata",
+        "(Hyōgo): Hata"
     ],
     "edges": [
-        "Heavy --[metal]--> band Dio",
         "Joseph --[andrews:]--> The History",
         "Abraham --[adams,]--> was the",
         "Lizzy --[van]--> Dorp: Elisabeth",
@@ -251,6 +250,7 @@
         "Alperton: --[alperton]--> area north-west",
         "Forms --[the]--> southern part",
         "Arc --[julio]--> (D-05): ARC",
-        "She --[and]--> ARC Agosto"
+        "She --[and]--> ARC Agosto",
+        "Hata --[station]--> (Hyōgo): Hata"
     ]
 }
