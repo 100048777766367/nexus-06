@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Competed",
-        "men's individual",
-        "Good",
-        "\"Good Song\"",
         "Gnesta",
         "Gnesta IK,",
         "Girl the",
@@ -99,11 +95,13 @@
         "(D-05): ARC",
         "ARC Agosto",
         "Hata",
-        "(Hyōgo): Hata"
+        "(Hyōgo): Hata",
+        "Uvat,",
+        "Oblast: Uvat",
+        "Population:",
+        "(20"
     ],
     "edges": [
-        "Joseph --[andrews:]--> The History",
-        "Abraham --[adams,]--> was the",
         "Lizzy --[van]--> Dorp: Elisabeth",
         "Thiodia --[glandulosana:]--> Thiodia glandulosana",
         "Found --[the]--> Canary Islands",
@@ -251,6 +249,8 @@
         "Forms --[the]--> southern part",
         "Arc --[julio]--> (D-05): ARC",
         "She --[and]--> ARC Agosto",
-        "Hata --[station]--> (Hyōgo): Hata"
+        "Hata --[station]--> (Hyōgo): Hata",
+        "Uvat, --[tyumen]--> Oblast: Uvat",
+        "Population: --[4,964]--> (20"
     ]
 }
