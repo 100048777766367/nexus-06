@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Girl the",
-        "Shaanxi",
         "The Shaanxi",
         "Furir",
         "Iftari: Furir",
@@ -99,10 +97,11 @@
         "Population:",
         "(20",
         "Trichostrongylus:",
-        "species are"
+        "species are",
+        "Carissa",
+        "Carissa 2024"
     ],
     "edges": [
-        "Thiodia --[glandulosana:]--> Thiodia glandulosana",
         "Found --[the]--> Canary Islands",
         "Philip --[greenspun:]--> Philip Greenspun",
         "Paradonea --[presleyi:]--> Paradonea presleyi",
@@ -251,6 +250,7 @@
         "Hata --[station]--> (Hyōgo): Hata",
         "Uvat, --[tyumen]--> Oblast: Uvat",
         "Population: --[4,964]--> (20",
-        "Trichostrongylus: --[trichostrongylus]--> species are"
+        "Trichostrongylus: --[trichostrongylus]--> species are",
+        "Carissa --[(film):]--> Carissa 2024"
     ]
 }
