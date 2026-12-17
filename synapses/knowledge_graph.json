@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Gnesta",
-        "Gnesta IK,",
         "Girl the",
         "Shaanxi",
         "The Shaanxi",
@@ -99,10 +97,11 @@
         "Uvat,",
         "Oblast: Uvat",
         "Population:",
-        "(20"
+        "(20",
+        "Trichostrongylus:",
+        "species are"
     ],
     "edges": [
-        "Lizzy --[van]--> Dorp: Elisabeth",
         "Thiodia --[glandulosana:]--> Thiodia glandulosana",
         "Found --[the]--> Canary Islands",
         "Philip --[greenspun:]--> Philip Greenspun",
@@ -251,6 +250,7 @@
         "She --[and]--> ARC Agosto",
         "Hata --[station]--> (Hyōgo): Hata",
         "Uvat, --[tyumen]--> Oblast: Uvat",
-        "Population: --[4,964]--> (20"
+        "Population: --[4,964]--> (20",
+        "Trichostrongylus: --[trichostrongylus]--> species are"
     ]
 }
