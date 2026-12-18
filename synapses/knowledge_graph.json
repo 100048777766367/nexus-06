@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "End: Echoes",
-        "Nestor",
         "Nestor Peak",
         "Wicked",
         "Sounds: Wicked",
@@ -99,10 +97,11 @@
         "Lotte",
         "Lotte von",
         "Teenage",
-        "Ninja Turtles:"
+        "Ninja Turtles:",
+        "Biological",
+        "crust: Biological"
     ],
     "edges": [
-        "Paradonea --[presleyi:]--> Paradonea presleyi",
         "Found --[zimbabwe]--> and South",
         "Andagadu: --[andagadu]--> (transl",
         "Handsome) --[2005]--> Telugu-language comedy",
@@ -251,6 +250,7 @@
         "Trichostrongylus: --[trichostrongylus]--> species are",
         "Carissa --[(film):]--> Carissa 2024",
         "Lotte --[ingrisch:]--> Lotte von",
-        "Teenage --[mutant]--> Ninja Turtles:"
+        "Teenage --[mutant]--> Ninja Turtles:",
+        "Biological --[soil]--> crust: Biological"
     ]
 }
