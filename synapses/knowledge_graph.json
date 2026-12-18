@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Iftari: Furir",
-        "Echoes",
         "End: Echoes",
         "Nestor",
         "Nestor Peak",
@@ -99,10 +97,11 @@
         "Carissa",
         "Carissa 2024",
         "Lotte",
-        "Lotte von"
+        "Lotte von",
+        "Teenage",
+        "Ninja Turtles:"
     ],
     "edges": [
-        "Philip --[greenspun:]--> Philip Greenspun",
         "Paradonea --[presleyi:]--> Paradonea presleyi",
         "Found --[zimbabwe]--> and South",
         "Andagadu: --[andagadu]--> (transl",
@@ -251,6 +250,7 @@
         "Population: --[4,964]--> (20",
         "Trichostrongylus: --[trichostrongylus]--> species are",
         "Carissa --[(film):]--> Carissa 2024",
-        "Lotte --[ingrisch:]--> Lotte von"
+        "Lotte --[ingrisch:]--> Lotte von",
+        "Teenage --[mutant]--> Ninja Turtles:"
     ]
 }
