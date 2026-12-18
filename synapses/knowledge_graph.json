@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The Shaanxi",
-        "Furir",
         "Iftari: Furir",
         "Echoes",
         "End: Echoes",
@@ -99,10 +97,11 @@
         "Trichostrongylus:",
         "species are",
         "Carissa",
-        "Carissa 2024"
+        "Carissa 2024",
+        "Lotte",
+        "Lotte von"
     ],
     "edges": [
-        "Found --[the]--> Canary Islands",
         "Philip --[greenspun:]--> Philip Greenspun",
         "Paradonea --[presleyi:]--> Paradonea presleyi",
         "Found --[zimbabwe]--> and South",
@@ -251,6 +250,7 @@
         "Uvat, --[tyumen]--> Oblast: Uvat",
         "Population: --[4,964]--> (20",
         "Trichostrongylus: --[trichostrongylus]--> species are",
-        "Carissa --[(film):]--> Carissa 2024"
+        "Carissa --[(film):]--> Carissa 2024",
+        "Lotte --[ingrisch:]--> Lotte von"
     ]
 }
