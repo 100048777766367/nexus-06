@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Rupert and",
-        "Alex",
         "Alex Dow",
         "the Ameri",
         "Pennsylvania",
@@ -99,10 +97,11 @@
         "Gained",
         "part the",
         "Nexus-06:",
-        "trí tuệ"
+        "trí tuệ",
+        "Richard",
+        "(politician): Richard"
     ],
     "edges": [
-        "Handsome) --[2005]--> Telugu-language comedy",
         "America's --[got]--> Talent season",
         "Maireana --[sedifolia:]--> Maireana sedifolia,",
         "Henrique --[chaves:]--> Henrique Chaves",
@@ -251,6 +250,7 @@
         "Teenage --[mutant]--> Ninja Turtles:",
         "Biological --[soil]--> crust: Biological",
         "Cheech --[marin:]--> Richard Anthony",
-        "Gained --[recognition]--> part the"
+        "Gained --[recognition]--> part the",
+        "Richard --[stone]--> (politician): Richard"
     ]
 }
