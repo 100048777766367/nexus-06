@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Alex Dow",
-        "the Ameri",
         "Pennsylvania",
         "Representatives, District",
         "Evacuation",
@@ -99,10 +97,11 @@
         "Nexus-06:",
         "trí tuệ",
         "Richard",
-        "(politician): Richard"
+        "(politician): Richard",
+        "Disfranchisement",
+        "the Reconstruction"
     ],
     "edges": [
-        "America's --[got]--> Talent season",
         "Maireana --[sedifolia:]--> Maireana sedifolia,",
         "Henrique --[chaves:]--> Henrique Chaves",
         "Portuguese --[racing]--> driver",
@@ -251,6 +250,7 @@
         "Biological --[soil]--> crust: Biological",
         "Cheech --[marin:]--> Richard Anthony",
         "Gained --[recognition]--> part the",
-        "Richard --[stone]--> (politician): Richard"
+        "Richard --[stone]--> (politician): Richard",
+        "Disfranchisement --[after]--> the Reconstruction"
     ]
 }
