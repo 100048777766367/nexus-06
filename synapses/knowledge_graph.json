@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Nestor Peak",
-        "Wicked",
-        "Sounds: Wicked",
-        "Gamer",
         "Gamer Network",
         "Founded",
         "Rupert and",
@@ -99,11 +95,13 @@
         "Teenage",
         "Ninja Turtles:",
         "Biological",
-        "crust: Biological"
+        "crust: Biological",
+        "Cheech",
+        "Richard Anthony",
+        "Gained",
+        "part the"
     ],
     "edges": [
-        "Found --[zimbabwe]--> and South",
-        "Andagadu: --[andagadu]--> (transl",
         "Handsome) --[2005]--> Telugu-language comedy",
         "America's --[got]--> Talent season",
         "Maireana --[sedifolia:]--> Maireana sedifolia,",
@@ -251,6 +249,8 @@
         "Carissa --[(film):]--> Carissa 2024",
         "Lotte --[ingrisch:]--> Lotte von",
         "Teenage --[mutant]--> Ninja Turtles:",
-        "Biological --[soil]--> crust: Biological"
+        "Biological --[soil]--> crust: Biological",
+        "Cheech --[marin:]--> Richard Anthony",
+        "Gained --[recognition]--> part the"
     ]
 }
