@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Oldsmobile",
-        "Cruiser: The",
-        "Mentakab",
-        "station: The",
         "Judith",
         "Judith Shea",
         "awarded degree",
@@ -99,11 +95,13 @@
         "Army",
         "served World",
         "Veneziaspitze:",
-        "Veneziaspitze mountain"
+        "Veneziaspitze mountain",
+        "Leptodema:",
+        "small genus",
+        "April",
+        "the Integrated"
     ],
     "edges": [
-        "Lauren --[landa:]--> Lauren Anne",
-        "The --[first]--> Tree: The",
         "The --[game]--> follow",
         "The --[firebrand]--> (Kemp novel):",
         "Kemp --[and]--> first published",
@@ -251,6 +249,8 @@
         "Opened --[its]--> first location",
         "James --[lawton]--> Collins: James",
         "Army --[who]--> served World",
-        "Veneziaspitze: --[the]--> Veneziaspitze mountain"
+        "Veneziaspitze: --[the]--> Veneziaspitze mountain",
+        "Leptodema: --[leptodema]--> small genus",
+        "April --[2020,]--> the Integrated"
     ]
 }
