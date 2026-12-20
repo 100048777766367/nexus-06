@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Pennsylvania",
-        "Representatives, District",
-        "Evacuation",
-        "(Massachusetts): Evacuation",
         "Béa",
         "Béa Ercolini",
         "She",
@@ -99,11 +95,13 @@
         "Richard",
         "(politician): Richard",
         "Disfranchisement",
-        "the Reconstruction"
+        "the Reconstruction",
+        "Tantalizers:",
+        "Nigerian fast",
+        "Opened",
+        "first location"
     ],
     "edges": [
-        "Maireana --[sedifolia:]--> Maireana sedifolia,",
-        "Henrique --[chaves:]--> Henrique Chaves",
         "Portuguese --[racing]--> driver",
         "Karen --[carney:]--> Karen Julia",
         "Peace --[canyon]--> Dam: The",
@@ -251,6 +249,8 @@
         "Cheech --[marin:]--> Richard Anthony",
         "Gained --[recognition]--> part the",
         "Richard --[stone]--> (politician): Richard",
-        "Disfranchisement --[after]--> the Reconstruction"
+        "Disfranchisement --[after]--> the Reconstruction",
+        "Tantalizers: --[tantalizers]--> Nigerian fast",
+        "Opened --[its]--> first location"
     ]
 }
