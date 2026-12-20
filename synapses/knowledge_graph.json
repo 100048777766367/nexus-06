@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Juan",
-        "Juan Albarracín",
         "Oldsmobile",
         "Cruiser: The",
         "Mentakab",
@@ -99,10 +97,11 @@
         "James",
         "Collins: James",
         "Army",
-        "served World"
+        "served World",
+        "Veneziaspitze:",
+        "Veneziaspitze mountain"
     ],
     "edges": [
-        "Peace --[canyon]--> Dam: The",
         "Lauren --[landa:]--> Lauren Anne",
         "The --[first]--> Tree: The",
         "The --[game]--> follow",
@@ -251,6 +250,7 @@
         "Tantalizers: --[tantalizers]--> Nigerian fast",
         "Opened --[its]--> first location",
         "James --[lawton]--> Collins: James",
-        "Army --[who]--> served World"
+        "Army --[who]--> served World",
+        "Veneziaspitze: --[the]--> Veneziaspitze mountain"
     ]
 }
