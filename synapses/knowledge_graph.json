@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Béa",
-        "Béa Ercolini",
-        "She",
-        "the editor-in-chief",
         "Juan",
         "Juan Albarracín",
         "Oldsmobile",
@@ -99,11 +95,13 @@
         "Tantalizers:",
         "Nigerian fast",
         "Opened",
-        "first location"
+        "first location",
+        "James",
+        "Collins: James",
+        "Army",
+        "served World"
     ],
     "edges": [
-        "Portuguese --[racing]--> driver",
-        "Karen --[carney:]--> Karen Julia",
         "Peace --[canyon]--> Dam: The",
         "Lauren --[landa:]--> Lauren Anne",
         "The --[first]--> Tree: The",
@@ -251,6 +249,8 @@
         "Richard --[stone]--> (politician): Richard",
         "Disfranchisement --[after]--> the Reconstruction",
         "Tantalizers: --[tantalizers]--> Nigerian fast",
-        "Opened --[its]--> first location"
+        "Opened --[its]--> first location",
+        "James --[lawton]--> Collins: James",
+        "Army --[who]--> served World"
     ]
 }
