@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "awarded degree",
-        "Douglas",
         "Sir Douglas",
         "Was",
         "chairman HSBC",
@@ -99,10 +97,11 @@
         "April",
         "the Integrated",
         "181st",
-        "Brigade: The"
+        "Brigade: The",
+        "Zaman",
+        "Zaman the"
     ],
     "edges": [
-        "The --[firebrand]--> (Kemp novel):",
         "Kemp --[and]--> first published",
         "Euryphaedra: --[euryphaedra]--> butterfly genus",
         "Contains --[only]--> one species,",
@@ -251,6 +250,7 @@
         "Veneziaspitze: --[the]--> Veneziaspitze mountain",
         "Leptodema: --[leptodema]--> small genus",
         "April --[2020,]--> the Integrated",
-        "181st --[mixed]--> Brigade: The"
+        "181st --[mixed]--> Brigade: The",
+        "Zaman --[(album):]--> Zaman the"
     ]
 }
