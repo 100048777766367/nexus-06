@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Praises Ring:",
-        "Delphinium",
         "Delphinium parishii,",
         "Barenaked",
         "Barenaked Ladies",
@@ -99,10 +97,11 @@
         "Daniel:",
         "Chellaiya Daniel",
         "Was",
-        "first"
+        "first",
+        "Planina",
+        "Golico: Planina"
     ],
     "edges": [
-        "Cybaeozyga --[furtiva:]--> Cybaeozyga furtiva",
         "Was --[described]--> 2025",
         "\"jesus --[saves\"]--> case: The",
         "2008 --[turkish]--> Super Cup:",
@@ -251,6 +250,7 @@
         "Zaman --[(album):]--> Zaman the",
         "Kamadjaja: --[karkono]--> Partokusumo, better",
         "Daniel: --[joseph]--> Chellaiya Daniel",
-        "Was --[the]--> first"
+        "Was --[the]--> first",
+        "Planina --[pod]--> Golico: Planina"
     ]
 }
