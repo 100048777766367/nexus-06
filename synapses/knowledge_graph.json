@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "chairman HSBC",
-        "Giorgi",
-        "Giorgi Kakhelishvili",
-        "Let",
         "Praises Ring:",
         "Delphinium",
         "Delphinium parishii,",
@@ -99,11 +95,13 @@
         "Zaman",
         "Zaman the",
         "Kamadjaja:",
-        "Partokusumo, better"
+        "Partokusumo, better",
+        "Daniel:",
+        "Chellaiya Daniel",
+        "Was",
+        "first"
     ],
     "edges": [
-        "Euryphaedra: --[euryphaedra]--> butterfly genus",
-        "Contains --[only]--> one species,",
         "Cybaeozyga --[furtiva:]--> Cybaeozyga furtiva",
         "Was --[described]--> 2025",
         "\"jesus --[saves\"]--> case: The",
@@ -251,6 +249,8 @@
         "April --[2020,]--> the Integrated",
         "181st --[mixed]--> Brigade: The",
         "Zaman --[(album):]--> Zaman the",
-        "Kamadjaja: --[karkono]--> Partokusumo, better"
+        "Kamadjaja: --[karkono]--> Partokusumo, better",
+        "Daniel: --[joseph]--> Chellaiya Daniel",
+        "Was --[the]--> first"
     ]
 }
