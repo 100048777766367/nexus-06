@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sir Douglas",
-        "Was",
         "chairman HSBC",
         "Giorgi",
         "Giorgi Kakhelishvili",
@@ -99,10 +97,11 @@
         "181st",
         "Brigade: The",
         "Zaman",
-        "Zaman the"
+        "Zaman the",
+        "Kamadjaja:",
+        "Partokusumo, better"
     ],
     "edges": [
-        "Kemp --[and]--> first published",
         "Euryphaedra: --[euryphaedra]--> butterfly genus",
         "Contains --[only]--> one species,",
         "Cybaeozyga --[furtiva:]--> Cybaeozyga furtiva",
@@ -251,6 +250,7 @@
         "Leptodema: --[leptodema]--> small genus",
         "April --[2020,]--> the Integrated",
         "181st --[mixed]--> Brigade: The",
-        "Zaman --[(album):]--> Zaman the"
+        "Zaman --[(album):]--> Zaman the",
+        "Kamadjaja: --[karkono]--> Partokusumo, better"
     ]
 }
