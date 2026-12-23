@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Delphinium parishii,",
-        "Barenaked",
-        "Barenaked Ladies",
-        "The",
         "began duo",
         "José",
         "López Arriortúa:",
@@ -99,11 +95,13 @@
         "Was",
         "first",
         "Planina",
-        "Golico: Planina"
+        "Golico: Planina",
+        "Bobcat",
+        "Bobcat Ballpark",
+        "Home",
+        "Tex"
     ],
     "edges": [
-        "Was --[described]--> 2025",
-        "\"jesus --[saves\"]--> case: The",
         "2008 --[turkish]--> Super Cup:",
         "Vic --[heyliger:]--> Victor Heyliger",
         "Played --[games]--> the National",
@@ -251,6 +249,8 @@
         "Kamadjaja: --[karkono]--> Partokusumo, better",
         "Daniel: --[joseph]--> Chellaiya Daniel",
         "Was --[the]--> first",
-        "Planina --[pod]--> Golico: Planina"
+        "Planina --[pod]--> Golico: Planina",
+        "Bobcat --[ballpark:]--> Bobcat Ballpark",
+        "Home --[the]--> Tex"
     ]
 }
