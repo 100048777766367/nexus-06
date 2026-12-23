@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "López Arriortúa:",
-        "Yamanome",
         "Yamanome Station",
         "Fanconi",
         "group protein:",
@@ -99,10 +97,11 @@
         "Home",
         "Tex",
         "Lacinius:",
-        "genus harvestmen"
+        "genus harvestmen",
+        "Guido",
+        "Guido Bellido"
     ],
     "edges": [
-        "Vic --[heyliger:]--> Victor Heyliger",
         "Played --[games]--> the National",
         "Villiers --[family:]--> Villiers aristocratic",
         "Over --[time,]--> various members",
@@ -251,6 +250,7 @@
         "Planina --[pod]--> Golico: Planina",
         "Bobcat --[ballpark:]--> Bobcat Ballpark",
         "Home --[the]--> Tex",
-        "Lacinius: --[lacinius]--> genus harvestmen"
+        "Lacinius: --[lacinius]--> genus harvestmen",
+        "Guido --[bellido:]--> Guido Bellido"
     ]
 }
