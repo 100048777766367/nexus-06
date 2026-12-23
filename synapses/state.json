@@ -1,6 +1,6 @@
 {
-    "generation_epoch": 250,
-    "last_t": 1797985820,
-    "quantum_cid": "531ddf745ed3eb5bbe61020cc3c1db4be0b127476bdde31149f93f23a6018a39275db059511cbc192f6ddf7d09b9770e6894968d03c612fae2f10988af2ec51c",
+    "generation_epoch": 251,
+    "last_t": 1798025411,
+    "quantum_cid": "28c1104686b32cca4c2baf4718a47b785e924f6f4aed89a4a725532e6f83e5b811d8ca25611a75dc449e0890914591ae5c9182126d407d9c5b65e84707171ea1",
     "status": "nexus06_causal_evolved"
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "began duo",
-        "José",
         "López Arriortúa:",
         "Yamanome",
         "Yamanome Station",
@@ -99,10 +97,11 @@
         "Bobcat",
         "Bobcat Ballpark",
         "Home",
-        "Tex"
+        "Tex",
+        "Lacinius:",
+        "genus harvestmen"
     ],
     "edges": [
-        "2008 --[turkish]--> Super Cup:",
         "Vic --[heyliger:]--> Victor Heyliger",
         "Played --[games]--> the National",
         "Villiers --[family:]--> Villiers aristocratic",
@@ -251,6 +250,7 @@
         "Was --[the]--> first",
         "Planina --[pod]--> Golico: Planina",
         "Bobcat --[ballpark:]--> Bobcat Ballpark",
-        "Home --[the]--> Tex"
+        "Home --[the]--> Tex",
+        "Lacinius: --[lacinius]--> genus harvestmen"
     ]
 }
