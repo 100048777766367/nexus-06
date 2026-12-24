@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The battle",
-        "Took",
-        "the September",
-        "Raja",
         "Raja Makutam",
         "Reddy",
         "the Vauhini",
@@ -99,11 +95,13 @@
         "Riedhausen:",
         "municipality the",
         "Clément",
-        "Clément Vidal"
+        "Clément Vidal",
+        "Danny",
+        "discography: American",
+        "After",
+        "third"
     ],
     "edges": [
-        "Over --[time,]--> various members",
-        "Canada–united --[kingdom]--> relations: Bilateral",
         "Mason --[professor]--> Genomics, Physiology,",
         "Tobi --[(island):]--> Tobi island",
         "Wide, --[and]--> has area",
@@ -251,6 +249,8 @@
         "Lacinius: --[lacinius]--> genus harvestmen",
         "Guido --[bellido:]--> Guido Bellido",
         "Riedhausen: --[riedhausen]--> municipality the",
-        "Clément --[vidal:]--> Clément Vidal"
+        "Clément --[vidal:]--> Clément Vidal",
+        "Danny --[gokey]--> discography: American",
+        "After --[finishing]--> third"
     ]
 }
