@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Yamanome Station",
-        "Fanconi",
         "group protein:",
         "Battle",
         "The battle",
@@ -99,10 +97,11 @@
         "Lacinius:",
         "genus harvestmen",
         "Guido",
-        "Guido Bellido"
+        "Guido Bellido",
+        "Riedhausen:",
+        "municipality the"
     ],
     "edges": [
-        "Played --[games]--> the National",
         "Villiers --[family:]--> Villiers aristocratic",
         "Over --[time,]--> various members",
         "Canada–united --[kingdom]--> relations: Bilateral",
@@ -251,6 +250,7 @@
         "Bobcat --[ballpark:]--> Bobcat Ballpark",
         "Home --[the]--> Tex",
         "Lacinius: --[lacinius]--> genus harvestmen",
-        "Guido --[bellido:]--> Guido Bellido"
+        "Guido --[bellido:]--> Guido Bellido",
+        "Riedhausen: --[riedhausen]--> municipality the"
     ]
 }
