@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "group protein:",
-        "Battle",
         "The battle",
         "Took",
         "the September",
@@ -99,10 +97,11 @@
         "Guido",
         "Guido Bellido",
         "Riedhausen:",
-        "municipality the"
+        "municipality the",
+        "Clément",
+        "Clément Vidal"
     ],
     "edges": [
-        "Villiers --[family:]--> Villiers aristocratic",
         "Over --[time,]--> various members",
         "Canada–united --[kingdom]--> relations: Bilateral",
         "Mason --[professor]--> Genomics, Physiology,",
@@ -251,6 +250,7 @@
         "Home --[the]--> Tex",
         "Lacinius: --[lacinius]--> genus harvestmen",
         "Guido --[bellido:]--> Guido Bellido",
-        "Riedhausen: --[riedhausen]--> municipality the"
+        "Riedhausen: --[riedhausen]--> municipality the",
+        "Clément --[vidal:]--> Clément Vidal"
     ]
 }
