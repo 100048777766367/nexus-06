@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Lee Bohanon",
-        "Bonner",
-        "Bonner German",
-        "was formed",
         "Paleolithic:",
         "Paleolithic, Old",
         "All",
@@ -99,11 +95,13 @@
         "Eliot",
         "his first",
         "Colosseum",
-        "Colosseum the"
+        "Colosseum the",
+        "Klcs:",
+        "tertiary PBS",
+        "Owned",
+        "Los Angeles"
     ],
     "edges": [
-        "Leitmeritz --[concentration]--> camp: Leitmeritz",
-        "Jailhouse --[(band):]--> Jailhouse American",
         "Formed --[1987,]--> they released",
         "Arthur --[bartholomew]--> (British Army",
         "Sweep --[(american]--> football): sweep",
@@ -251,6 +249,8 @@
         "Sadok --[sassi:]--> Sadok Sassi,",
         "Sweeney --[agonistes:]--> Sweeney Agonistes",
         "Eliot --[was]--> his first",
-        "Colosseum --[(album):]--> Colosseum the"
+        "Colosseum --[(album):]--> Colosseum the",
+        "Klcs: --[klcs]--> tertiary PBS",
+        "Owned --[the]--> Los Angeles"
     ]
 }
