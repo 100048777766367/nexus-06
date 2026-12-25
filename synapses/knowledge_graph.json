@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lee Robert",
-        "Bohanon:",
         "Lee Bohanon",
         "Bonner",
         "Bonner German",
@@ -99,10 +97,11 @@
         "Sweeney",
         "Sweeney Agonistes",
         "Eliot",
-        "his first"
+        "his first",
+        "Colosseum",
+        "Colosseum the"
     ],
     "edges": [
-        "Kinomiya --[station:]--> Kinomiya Station",
         "Leitmeritz --[concentration]--> camp: Leitmeritz",
         "Jailhouse --[(band):]--> Jailhouse American",
         "Formed --[1987,]--> they released",
@@ -251,6 +250,7 @@
         "After --[finishing]--> third",
         "Sadok --[sassi:]--> Sadok Sassi,",
         "Sweeney --[agonistes:]--> Sweeney Agonistes",
-        "Eliot --[was]--> his first"
+        "Eliot --[was]--> his first",
+        "Colosseum --[(album):]--> Colosseum the"
     ]
 }
