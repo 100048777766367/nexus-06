@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "the Vauhini",
-        "Robert",
-        "Robert Brieger",
-        "Lee",
         "Lee Robert",
         "Bohanon:",
         "Lee Bohanon",
@@ -99,11 +95,13 @@
         "After",
         "third",
         "Sadok",
-        "Sadok Sassi,"
+        "Sadok Sassi,",
+        "Sweeney",
+        "Sweeney Agonistes",
+        "Eliot",
+        "his first"
     ],
     "edges": [
-        "Tobi --[(island):]--> Tobi island",
-        "Wide, --[and]--> has area",
         "Kinomiya --[station:]--> Kinomiya Station",
         "Leitmeritz --[concentration]--> camp: Leitmeritz",
         "Jailhouse --[(band):]--> Jailhouse American",
@@ -251,6 +249,8 @@
         "Clément --[vidal:]--> Clément Vidal",
         "Danny --[gokey]--> discography: American",
         "After --[finishing]--> third",
-        "Sadok --[sassi:]--> Sadok Sassi,"
+        "Sadok --[sassi:]--> Sadok Sassi,",
+        "Sweeney --[agonistes:]--> Sweeney Agonistes",
+        "Eliot --[was]--> his first"
     ]
 }
