@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Raja Makutam",
-        "Reddy",
         "the Vauhini",
         "Robert",
         "Robert Brieger",
@@ -99,10 +97,11 @@
         "Danny",
         "discography: American",
         "After",
-        "third"
+        "third",
+        "Sadok",
+        "Sadok Sassi,"
     ],
     "edges": [
-        "Mason --[professor]--> Genomics, Physiology,",
         "Tobi --[(island):]--> Tobi island",
         "Wide, --[and]--> has area",
         "Kinomiya --[station:]--> Kinomiya Station",
@@ -251,6 +250,7 @@
         "Riedhausen: --[riedhausen]--> municipality the",
         "Clément --[vidal:]--> Clément Vidal",
         "Danny --[gokey]--> discography: American",
-        "After --[finishing]--> third"
+        "After --[finishing]--> third",
+        "Sadok --[sassi:]--> Sadok Sassi,"
     ]
 }
