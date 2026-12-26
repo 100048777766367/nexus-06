@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Sixteen",
-        "eleven men",
-        "(spreadsheet",
-        "cross-platform, free,",
         "Angels",
         "Universe: Angels",
         "role",
@@ -99,11 +95,13 @@
         "Rajendra",
         "Rajendra Pandurang",
         "Privredna",
-        "Zagreb: Privredna"
+        "Zagreb: Privredna",
+        "Mays",
+        "May's Island",
+        "Functioning",
+        "center much"
     ],
     "edges": [
-        "Amber --[lyon:]--> Amber Elizabeth",
-        "She --[known]--> for her",
         "Sami --[khedira:]--> Sami Khedira",
         "Currently --[the]--> assistan",
         "Nina --[siciliana:]--> (La) Nina",
@@ -251,6 +249,8 @@
         "Owned --[the]--> Los Angeles",
         "George --[etzel]--> Pearcy: George",
         "Rajendra --[kerkar:]--> Rajendra Pandurang",
-        "Privredna --[banka]--> Zagreb: Privredna"
+        "Privredna --[banka]--> Zagreb: Privredna",
+        "Mays --[island:]--> May's Island",
+        "Functioning --[civic]--> center much"
     ]
 }
