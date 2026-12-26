@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "All",
-        "Dream: \"All",
         "Trinidad",
         "Tobago the",
         "Sixteen",
@@ -99,10 +97,11 @@
         "Owned",
         "Los Angeles",
         "George",
-        "Pearcy: George"
+        "Pearcy: George",
+        "Rajendra",
+        "Rajendra Pandurang"
     ],
     "edges": [
-        "Arthur --[bartholomew]--> (British Army",
         "Sweep --[(american]--> football): sweep",
         "Amber --[lyon:]--> Amber Elizabeth",
         "She --[known]--> for her",
@@ -251,6 +250,7 @@
         "Colosseum --[(album):]--> Colosseum the",
         "Klcs: --[klcs]--> tertiary PBS",
         "Owned --[the]--> Los Angeles",
-        "George --[etzel]--> Pearcy: George"
+        "George --[etzel]--> Pearcy: George",
+        "Rajendra --[kerkar:]--> Rajendra Pandurang"
     ]
 }
