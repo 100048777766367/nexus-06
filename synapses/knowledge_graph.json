@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Trinidad",
-        "Tobago the",
         "Sixteen",
         "eleven men",
         "(spreadsheet",
@@ -99,10 +97,11 @@
         "George",
         "Pearcy: George",
         "Rajendra",
-        "Rajendra Pandurang"
+        "Rajendra Pandurang",
+        "Privredna",
+        "Zagreb: Privredna"
     ],
     "edges": [
-        "Sweep --[(american]--> football): sweep",
         "Amber --[lyon:]--> Amber Elizabeth",
         "She --[known]--> for her",
         "Sami --[khedira:]--> Sami Khedira",
@@ -251,6 +250,7 @@
         "Klcs: --[klcs]--> tertiary PBS",
         "Owned --[the]--> Los Angeles",
         "George --[etzel]--> Pearcy: George",
-        "Rajendra --[kerkar:]--> Rajendra Pandurang"
+        "Rajendra --[kerkar:]--> Rajendra Pandurang",
+        "Privredna --[banka]--> Zagreb: Privredna"
     ]
 }
