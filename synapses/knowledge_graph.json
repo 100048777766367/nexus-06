@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Paleolithic:",
-        "Paleolithic, Old",
         "All",
         "Dream: \"All",
         "Trinidad",
@@ -99,10 +97,11 @@
         "Klcs:",
         "tertiary PBS",
         "Owned",
-        "Los Angeles"
+        "Los Angeles",
+        "George",
+        "Pearcy: George"
     ],
     "edges": [
-        "Formed --[1987,]--> they released",
         "Arthur --[bartholomew]--> (British Army",
         "Sweep --[(american]--> football): sweep",
         "Amber --[lyon:]--> Amber Elizabeth",
@@ -251,6 +250,7 @@
         "Eliot --[was]--> his first",
         "Colosseum --[(album):]--> Colosseum the",
         "Klcs: --[klcs]--> tertiary PBS",
-        "Owned --[the]--> Los Angeles"
+        "Owned --[the]--> Los Angeles",
+        "George --[etzel]--> Pearcy: George"
     ]
 }
