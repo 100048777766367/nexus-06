@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "role",
-        "Alperton:",
         "area north-west",
         "Forms",
         "southern part",
@@ -99,10 +97,11 @@
         "Functioning",
         "center much",
         "Mairia",
-        "Mairia hirsuta"
+        "Mairia hirsuta",
+        "Mouthful",
+        "(book): Mouthful"
     ],
     "edges": [
-        "Currently --[the]--> assistan",
         "Nina --[siciliana:]--> (La) Nina",
         "Callicore --[excelsior:]--> Callicore excelsior,",
         "2021 --[nagaland]--> killings: December",
@@ -251,6 +250,7 @@
         "Privredna --[banka]--> Zagreb: Privredna",
         "Mays --[island:]--> May's Island",
         "Functioning --[civic]--> center much",
-        "Mairia --[hirsuta:]--> Mairia hirsuta"
+        "Mairia --[hirsuta:]--> Mairia hirsuta",
+        "Mouthful --[air]--> (book): Mouthful"
     ]
 }
