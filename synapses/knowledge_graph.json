@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "area north-west",
-        "Forms",
-        "southern part",
-        "Arc",
         "(D-05): ARC",
         "ARC Agosto",
         "Hata",
@@ -99,11 +95,13 @@
         "Mairia",
         "Mairia hirsuta",
         "Mouthful",
-        "(book): Mouthful"
+        "(book): Mouthful",
+        "Necklace",
+        "railway station:",
+        "Localities",
+        "Minister Road,"
     ],
     "edges": [
-        "Nina --[siciliana:]--> (La) Nina",
-        "Callicore --[excelsior:]--> Callicore excelsior,",
         "2021 --[nagaland]--> killings: December",
         "Ncis --[season]--> 13: The",
         "Ernest --[silva:]--> Sir Albert",
@@ -251,6 +249,8 @@
         "Mays --[island:]--> May's Island",
         "Functioning --[civic]--> center much",
         "Mairia --[hirsuta:]--> Mairia hirsuta",
-        "Mouthful --[air]--> (book): Mouthful"
+        "Mouthful --[air]--> (book): Mouthful",
+        "Necklace --[road]--> railway station:",
+        "Localities --[like]--> Minister Road,"
     ]
 }
