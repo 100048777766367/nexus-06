@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Angels",
-        "Universe: Angels",
         "role",
         "Alperton:",
         "area north-west",
@@ -99,10 +97,11 @@
         "Mays",
         "May's Island",
         "Functioning",
-        "center much"
+        "center much",
+        "Mairia",
+        "Mairia hirsuta"
     ],
     "edges": [
-        "Sami --[khedira:]--> Sami Khedira",
         "Currently --[the]--> assistan",
         "Nina --[siciliana:]--> (La) Nina",
         "Callicore --[excelsior:]--> Callicore excelsior,",
@@ -251,6 +250,7 @@
         "Rajendra --[kerkar:]--> Rajendra Pandurang",
         "Privredna --[banka]--> Zagreb: Privredna",
         "Mays --[island:]--> May's Island",
-        "Functioning --[civic]--> center much"
+        "Functioning --[civic]--> center much",
+        "Mairia --[hirsuta:]--> Mairia hirsuta"
     ]
 }
