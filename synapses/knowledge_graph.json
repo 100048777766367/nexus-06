@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "(D-05): ARC",
-        "ARC Agosto",
         "Hata",
         "(Hyōgo): Hata",
         "Uvat,",
@@ -99,10 +97,11 @@
         "Necklace",
         "railway station:",
         "Localities",
-        "Minister Road,"
+        "Minister Road,",
+        "Byzantine",
+        "Cilicia: The"
     ],
     "edges": [
-        "2021 --[nagaland]--> killings: December",
         "Ncis --[season]--> 13: The",
         "Ernest --[silva:]--> Sir Albert",
         "Aurel --[șelaru:]--> Aurel Șelaru",
@@ -251,6 +250,7 @@
         "Mairia --[hirsuta:]--> Mairia hirsuta",
         "Mouthful --[air]--> (book): Mouthful",
         "Necklace --[road]--> railway station:",
-        "Localities --[like]--> Minister Road,"
+        "Localities --[like]--> Minister Road,",
+        "Byzantine --[reconquest]--> Cilicia: The"
     ]
 }

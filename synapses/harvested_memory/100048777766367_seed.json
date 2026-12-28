@@ -1,15 +1,15 @@
 {
     "contract": "bodhi.seed.v1",
     "source_node": "100048777766367/seed",
-    "timestamp": 1798383721,
-    "decision": 0.9004976209574307,
+    "timestamp": 1798432838,
+    "decision": 0.903994076976069,
     "command_pulse": [
-        0.9005,
-        0.0995
+        0.904,
+        0.096
     ],
     "features": [
-        0.9005,
-        0.0995
+        0.904,
+        0.096
     ],
     "gossip_network": [
         "100048777766367/retina",
@@ -17,5 +17,5 @@
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "b34d6910e816fced142d08538ca6d19b27651aac6b365bd3034b4e96a1a5a486024965fc27f712e91815d3b32b07405e2beef3b3c88bf1dc8144350f38e8d4c4"
+    "quantum_cid": "db17f42059111bdcd657c5db187420e375dd66cc2fe3854566cd4f0e93ed5238e1600fa53b450cec4fdb2656007a548c61778a490167ec971f304e188b5008e2"
 }
