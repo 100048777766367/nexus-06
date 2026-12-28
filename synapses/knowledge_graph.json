@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hata",
-        "(Hyōgo): Hata",
         "Uvat,",
         "Oblast: Uvat",
         "Population:",
@@ -99,10 +97,11 @@
         "Localities",
         "Minister Road,",
         "Byzantine",
-        "Cilicia: The"
+        "Cilicia: The",
+        "Bazoches-les-hautes:",
+        "commune the"
     ],
     "edges": [
-        "Ncis --[season]--> 13: The",
         "Ernest --[silva:]--> Sir Albert",
         "Aurel --[șelaru:]--> Aurel Șelaru",
         "Chợ --[lách:]--> Chợ Lách",
@@ -251,6 +250,7 @@
         "Mouthful --[air]--> (book): Mouthful",
         "Necklace --[road]--> railway station:",
         "Localities --[like]--> Minister Road,",
-        "Byzantine --[reconquest]--> Cilicia: The"
+        "Byzantine --[reconquest]--> Cilicia: The",
+        "Bazoches-les-hautes: --[bazoches-les-hautes]--> commune the"
     ]
 }
