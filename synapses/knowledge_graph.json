@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Uvat,",
-        "Oblast: Uvat",
         "Population:",
         "(20",
         "Trichostrongylus:",
@@ -99,10 +97,11 @@
         "Byzantine",
         "Cilicia: The",
         "Bazoches-les-hautes:",
-        "commune the"
+        "commune the",
+        "Jeff",
+        "Jeff Shulman"
     ],
     "edges": [
-        "Ernest --[silva:]--> Sir Albert",
         "Aurel --[șelaru:]--> Aurel Șelaru",
         "Chợ --[lách:]--> Chợ Lách",
         "Kokošnje: --[kokošnje]--> settlement around",
@@ -251,6 +250,7 @@
         "Necklace --[road]--> railway station:",
         "Localities --[like]--> Minister Road,",
         "Byzantine --[reconquest]--> Cilicia: The",
-        "Bazoches-les-hautes: --[bazoches-les-hautes]--> commune the"
+        "Bazoches-les-hautes: --[bazoches-les-hautes]--> commune the",
+        "Jeff --[shulman:]--> Jeff Shulman"
     ]
 }
