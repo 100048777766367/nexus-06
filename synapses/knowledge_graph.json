@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Trichostrongylus:",
-        "species are",
-        "Carissa",
-        "Carissa 2024",
         "Lotte",
         "Lotte von",
         "Teenage",
@@ -99,11 +95,13 @@
         "Jeff",
         "Jeff Shulman",
         "South",
-        "National Time"
+        "National Time",
+        "Joy",
+        "Arthur: Joy",
+        "1966",
+        "was the"
     ],
     "edges": [
-        "Chợ --[lách:]--> Chợ Lách",
-        "Kokošnje: --[kokošnje]--> settlement around",
         "1998 --[football]--> League Third",
         "San --[wai]--> Tsai (Tai",
         "Are --[electrocution:]--> are Electrocution",
@@ -251,6 +249,8 @@
         "Byzantine --[reconquest]--> Cilicia: The",
         "Bazoches-les-hautes: --[bazoches-les-hautes]--> commune the",
         "Jeff --[shulman:]--> Jeff Shulman",
-        "South --[african]--> National Time"
+        "South --[african]--> National Time",
+        "Joy --[lim]--> Arthur: Joy",
+        "1966 --[she]--> was the"
     ]
 }
