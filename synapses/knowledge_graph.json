@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Population:",
-        "(20",
         "Trichostrongylus:",
         "species are",
         "Carissa",
@@ -99,10 +97,11 @@
         "Bazoches-les-hautes:",
         "commune the",
         "Jeff",
-        "Jeff Shulman"
+        "Jeff Shulman",
+        "South",
+        "National Time"
     ],
     "edges": [
-        "Aurel --[șelaru:]--> Aurel Șelaru",
         "Chợ --[lách:]--> Chợ Lách",
         "Kokošnje: --[kokošnje]--> settlement around",
         "1998 --[football]--> League Third",
@@ -251,6 +250,7 @@
         "Localities --[like]--> Minister Road,",
         "Byzantine --[reconquest]--> Cilicia: The",
         "Bazoches-les-hautes: --[bazoches-les-hautes]--> commune the",
-        "Jeff --[shulman:]--> Jeff Shulman"
+        "Jeff --[shulman:]--> Jeff Shulman",
+        "South --[african]--> National Time"
     ]
 }
