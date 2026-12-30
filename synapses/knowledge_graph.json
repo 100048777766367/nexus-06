@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lotte",
-        "Lotte von",
         "Teenage",
         "Ninja Turtles:",
         "Biological",
@@ -99,10 +97,11 @@
         "Joy",
         "Arthur: Joy",
         "1966",
-        "was the"
+        "was the",
+        "Halt:",
+        "was American"
     ],
     "edges": [
-        "1998 --[football]--> League Third",
         "San --[wai]--> Tsai (Tai",
         "Are --[electrocution:]--> are Electrocution",
         "Coraciimorphae: --[coraciimorphae]--> clade birds",
@@ -251,6 +250,7 @@
         "Jeff --[shulman:]--> Jeff Shulman",
         "South --[african]--> National Time",
         "Joy --[lim]--> Arthur: Joy",
-        "1966 --[she]--> was the"
+        "1966 --[she]--> was the",
+        "Halt: --[halt]--> was American"
     ]
 }
