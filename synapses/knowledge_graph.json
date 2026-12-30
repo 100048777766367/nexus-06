@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Biological",
-        "crust: Biological",
         "Cheech",
         "Richard Anthony",
         "Gained",
@@ -99,10 +97,11 @@
         "Halt:",
         "was American",
         "Volovo,",
-        "Oblast: Volovo"
+        "Oblast: Volovo",
+        "Mark",
+        "(politician): Mark"
     ],
     "edges": [
-        "Are --[electrocution:]--> are Electrocution",
         "Coraciimorphae: --[coraciimorphae]--> clade birds",
         "Peranemid: --[the]--> peranemids are",
         "They --[belong]--> the Eugleni",
@@ -251,6 +250,7 @@
         "Joy --[lim]--> Arthur: Joy",
         "1966 --[she]--> was the",
         "Halt: --[halt]--> was American",
-        "Volovo, --[lipetsk]--> Oblast: Volovo"
+        "Volovo, --[lipetsk]--> Oblast: Volovo",
+        "Mark --[rose]--> (politician): Mark"
     ]
 }
