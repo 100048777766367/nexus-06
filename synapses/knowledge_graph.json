@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Teenage",
-        "Ninja Turtles:",
         "Biological",
         "crust: Biological",
         "Cheech",
@@ -99,10 +97,11 @@
         "1966",
         "was the",
         "Halt:",
-        "was American"
+        "was American",
+        "Volovo,",
+        "Oblast: Volovo"
     ],
     "edges": [
-        "San --[wai]--> Tsai (Tai",
         "Are --[electrocution:]--> are Electrocution",
         "Coraciimorphae: --[coraciimorphae]--> clade birds",
         "Peranemid: --[the]--> peranemids are",
@@ -251,6 +250,7 @@
         "South --[african]--> National Time",
         "Joy --[lim]--> Arthur: Joy",
         "1966 --[she]--> was the",
-        "Halt: --[halt]--> was American"
+        "Halt: --[halt]--> was American",
+        "Volovo, --[lipetsk]--> Oblast: Volovo"
     ]
 }
