@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Cheech",
-        "Richard Anthony",
-        "Gained",
-        "part the",
-        "Nexus-06:",
-        "trí tuệ",
         "Richard",
         "(politician): Richard",
         "Disfranchisement",
@@ -99,12 +93,15 @@
         "Volovo,",
         "Oblast: Volovo",
         "Mark",
-        "(politician): Mark"
+        "(politician): Mark",
+        "Millstone,",
+        "Jersey: Millstone",
+        "State",
+        "Jersey",
+        "The",
+        "was originally"
     ],
     "edges": [
-        "Coraciimorphae: --[coraciimorphae]--> clade birds",
-        "Peranemid: --[the]--> peranemids are",
-        "They --[belong]--> the Eugleni",
         "Assembly --[the]--> Republic (Northern",
         "Has --[members,]--> elected",
         "Diethanolamide: --[diethanolamides]--> are common",
@@ -251,6 +248,9 @@
         "1966 --[she]--> was the",
         "Halt: --[halt]--> was American",
         "Volovo, --[lipetsk]--> Oblast: Volovo",
-        "Mark --[rose]--> (politician): Mark"
+        "Mark --[rose]--> (politician): Mark",
+        "Millstone, --[new]--> Jersey: Millstone",
+        "State --[new]--> Jersey",
+        "The --[borough]--> was originally"
     ]
 }
