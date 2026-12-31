@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Richard",
-        "(politician): Richard",
-        "Disfranchisement",
-        "the Reconstruction",
         "Tantalizers:",
         "Nigerian fast",
         "Opened",
@@ -99,11 +95,13 @@
         "State",
         "Jersey",
         "The",
-        "was originally"
+        "was originally",
+        "Mvd",
+        "Moscow: MVD",
+        "Represents",
+        "Russian Ministry"
     ],
     "edges": [
-        "Assembly --[the]--> Republic (Northern",
-        "Has --[members,]--> elected",
         "Diethanolamide: --[diethanolamides]--> are common",
         "Pennsylvania's --[9th]--> Senate district:",
         "Valdecastillo: --[valdecastillo]--> locality located",
@@ -251,6 +249,8 @@
         "Mark --[rose]--> (politician): Mark",
         "Millstone, --[new]--> Jersey: Millstone",
         "State --[new]--> Jersey",
-        "The --[borough]--> was originally"
+        "The --[borough]--> was originally",
+        "Mvd --[rossii]--> Moscow: MVD",
+        "Represents --[the]--> Russian Ministry"
     ]
 }
