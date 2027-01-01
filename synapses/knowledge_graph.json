@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Tantalizers:",
-        "Nigerian fast",
-        "Opened",
-        "first location",
         "James",
         "Collins: James",
         "Army",
@@ -99,11 +95,13 @@
         "Mvd",
         "Moscow: MVD",
         "Represents",
-        "Russian Ministry"
+        "Russian Ministry",
+        "Shaki-zagatala",
+        "Region: Shaki-Zagatala",
+        "Borders",
+        "the north"
     ],
     "edges": [
-        "Diethanolamide: --[diethanolamides]--> are common",
-        "Pennsylvania's --[9th]--> Senate district:",
         "Valdecastillo: --[valdecastillo]--> locality located",
         "Xerces --[blue:]--> The Xerces",
         "The --[species]--> live",
@@ -251,6 +249,8 @@
         "State --[new]--> Jersey",
         "The --[borough]--> was originally",
         "Mvd --[rossii]--> Moscow: MVD",
-        "Represents --[the]--> Russian Ministry"
+        "Represents --[the]--> Russian Ministry",
+        "Shaki-zagatala --[economic]--> Region: Shaki-Zagatala",
+        "Borders --[russia]--> the north"
     ]
 }
