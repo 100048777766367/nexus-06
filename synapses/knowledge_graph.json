@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Veneziaspitze:",
-        "Veneziaspitze mountain",
         "Leptodema:",
         "small genus",
         "April",
@@ -99,10 +97,11 @@
         "Mansonella:",
         "genus parasitic",
         "Includes",
-        "species that"
+        "species that",
+        "Journey",
+        "South: The"
     ],
     "edges": [
-        "The --[species]--> live",
         "Sigurd --[(opera):]--> Sigurd opera",
         "South --[guthrie,]--> Tennessee: South",
         "Lamé's --[special]--> quartic: Lamé's",
@@ -251,6 +250,7 @@
         "Shaki-zagatala --[economic]--> Region: Shaki-Zagatala",
         "Borders --[russia]--> the north",
         "Mansonella: --[mansonella]--> genus parasitic",
-        "Includes --[three]--> species that"
+        "Includes --[three]--> species that",
+        "Journey --[the]--> South: The"
     ]
 }
