@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Leptodema:",
-        "small genus",
         "April",
         "the Integrated",
         "181st",
@@ -99,10 +97,11 @@
         "Includes",
         "species that",
         "Journey",
-        "South: The"
+        "South: The",
+        "Ansty,",
+        "Ansty small"
     ],
     "edges": [
-        "Sigurd --[(opera):]--> Sigurd opera",
         "South --[guthrie,]--> Tennessee: South",
         "Lamé's --[special]--> quartic: Lamé's",
         "Nature --[reviews]--> Microbiology: Nature",
@@ -251,6 +250,7 @@
         "Borders --[russia]--> the north",
         "Mansonella: --[mansonella]--> genus parasitic",
         "Includes --[three]--> species that",
-        "Journey --[the]--> South: The"
+        "Journey --[the]--> South: The",
+        "Ansty, --[wiltshire:]--> Ansty small"
     ]
 }
