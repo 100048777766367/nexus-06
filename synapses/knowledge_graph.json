@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "April",
-        "the Integrated",
         "181st",
         "Brigade: The",
         "Zaman",
@@ -99,11 +97,11 @@
         "Journey",
         "South: The",
         "Ansty,",
-        "Ansty small"
+        "Ansty small",
+        "(Virginia politician):",
+        "ancestry, all"
     ],
     "edges": [
-        "South --[guthrie,]--> Tennessee: South",
-        "Lamé's --[special]--> quartic: Lamé's",
         "Nature --[reviews]--> Microbiology: Nature",
         "Francis --[trowbridge]--> Sherman: Francis",
         "Served --[the]--> cavalry and",
@@ -251,6 +249,8 @@
         "Mansonella: --[mansonella]--> genus parasitic",
         "Includes --[three]--> species that",
         "Journey --[the]--> South: The",
-        "Ansty, --[wiltshire:]--> Ansty small"
+        "Ansty, --[wiltshire:]--> Ansty small",
+        "George --[ainslie]--> (Virginia politician):",
+        "Was --[english]--> ancestry, all"
     ]
 }
